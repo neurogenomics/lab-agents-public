@@ -1,0 +1,29 @@
+# Credentials and sensitive data
+.env
+.env.local
+.env.*.local
+
+# OS and editor files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+
+# Temporary files
+*.tmp
+*.log
+
+# Local data and generated output
+*_thumbnails/
+*_Experiment_Summary.docx
